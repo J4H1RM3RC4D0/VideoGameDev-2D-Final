@@ -3,6 +3,7 @@
 *The last knight of a burned town. One candle left to light.*
 
 Ashes of Fairglen is a top-down 2D action-adventure game set in a dark medieval fantasy world. Built in Unity 6 (URP 2D) as the final project for the Video Game Development course.
+Developed by Jahir Mercado
 
 [![Ashes of Fairglen gameplay video](images/oswin-drain.jpg)](images/Recording%202026-12-17%20101837.mp4)
 
