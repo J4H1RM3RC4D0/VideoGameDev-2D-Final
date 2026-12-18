@@ -345,39 +345,6 @@ Documentation files:
 | [`Systems.md`](Systems.md) | Script-by-script reference for every level and system |
 | [`images/`](images/) | The gameplay video (`Recording 2026-12-17 101837.mp4`), 12 named `.jpg` screenshots, 9 development `Screenshot …png` captures, and [`images/README.md`](images/README.md), which describes the named screenshots and how to capture more |
 
-## 11. Editor tools
-
-Every tool is under the **Ashes of Fairglen** menu in the Unity editor:
-
-| Menu item | Script | What it does |
-|---|---|---|
-| Build Act 1 - Ruined Town | `TownBuilderTool` | Builds the whole town with its enemies, signs and boss arena |
-| Build Act 2 - Drowned Catacombs | `CatacombsBuilderTool` | Builds the catacombs, relics, ambush and shrine |
-| Build Main Menu and Ending | `MenuBuilderTool` | Builds both scenes and sets the build order |
-| Set Up Player Test Scene | `PlayerSetupTool` | Builds the `SirAldric` prefab, the camera and a walled test room |
-| Rebuild Gravewarden / Brother Oswin Prefab | `BossPrefabTool` | Rebuilds the boss prefabs |
-| Update Enemy Prefabs / Create Boss Stats Assets | `EnemyPrefabTool` and others | Creates the stats assets from the current prefab values |
-| Build Sprite Atlases | `SpriteAtlasTool` | Packs sprites into V2 atlases |
-| Add Atmosphere to Open Scene | `AtmosphereTool` | Adds post-processing and ambient particles |
-| Reapply Pixel Art Import Settings | `PixelArtImportSettings` | Applies 16 PPU, point filtering and the other import settings again |
-| Build Windows Game (.exe) | `WindowsBuildTool` | Builds the Windows game |
-| Playtest → … | (playtest tools) | Jumps to the boss, halves its health, defeats it, or gives all relics |
-
-## 12. Scope changes
-
-To finish on time, we cut the original four-act story down to two playable acts:
-
-| Original plan | What shipped |
-|---|---|
-| Act II (catacombs and the Crypt Ogre) followed by Act III (Ashwood Forest and Greyspire Mountain) | A single Act II in the Drowned Catacombs that holds the candle, the lantern and the flame, with Oswin as the boss |
-| The Shrine of the Pale Pyre on top of Greyspire Mountain | The Shrine is the deepest crypt under the chapel |
-| The Ember Lantern in a forest hermitage | The lantern rests in the Keepers' Tombs |
-| The Crypt Ogre boss | Cut. An ambush guards the candle instead. |
-| Forest and mountain enemies | Cut |
-| The Final Vigil against Malgreth | Cut from this version. The game ends when Aldric relights the Azure Flame. |
-
-Other changes were made to fit the free assets. Drowned Spirits became Bog Oozes and Hollow Monks became Lesser Demons. Tamsin became a dwarf so her sprite would match the 16x16 art. We drew the candle body by hand because the candle pack turned out to be paid, and the blue flame is a CC0 candle flame tinted blue. [GameDesign.md](GameDesign.md#story-changes-made-to-fit-free-assets) has the full tables.
-
 ## 13. Known limitations and future work
 
 - Act III, *The Final Vigil*, with the multi-phase Malgreth fight, is designed but not built. The epilogue sets it up.
