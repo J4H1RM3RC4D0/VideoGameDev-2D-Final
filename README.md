@@ -78,7 +78,6 @@ Approximate timestamps:
 | 3:40 | The cold Pyre: Aldric relights the Azure Flame with the Vigil Candle |
 | 4:00 | Epilogue and credits |
 
-> GitHub rejects files over 100 MB, so this 234 MB recording can't be pushed as it is. To put the README on GitHub, compress the video below 100 MB or upload it to YouTube as Unlisted, and change the video links in this README to point there.
 
 ### Screenshots
 
